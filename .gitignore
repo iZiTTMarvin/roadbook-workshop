@@ -1,0 +1,30 @@
+# env & secrets
+.env
+.env.*
+!.env.example
+application-local.yml
+**/application-local.yml
+
+# java
+backend/target/
+*.class
+*.jar
+!backend/.mvn/wrapper/maven-wrapper.jar
+*.log
+*.iml
+.idea/
+.vscode/
+*.swp
+
+# node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# os
+Thumbs.db
+.DS_Store
+
+# docker volumes
+data/
